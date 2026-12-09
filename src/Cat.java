@@ -1,5 +1,5 @@
 
-public class cat extends Animal {
+public class Cat extends Animal {
 
     public Cat(String name, int age, String status) {
 
