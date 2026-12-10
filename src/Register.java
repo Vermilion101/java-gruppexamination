@@ -19,12 +19,12 @@ public class Register {
         }
     }
 
-    public void addAnimal(String name, int age, String status) {
-        if (age >= 0) {
-            animalList.add(new Cat(name, age, status));
-            System.out.println(name + " added successfully.");
+    public void addAnimal(Animal animal) {
+        if (animal == null) {
+            System.out.println("Animal is invalid!");
         } else {
-            System.out.println("Age cannot be negative!");
+            animalList.add(animal);
+            System.out.println("Animal added successfully.");
         }
         
     }
@@ -35,8 +35,7 @@ public class Register {
             if (a.getName().toLowerCase().contains(keyword.toLowerCase())) {
                 a.displayInfo();
                 amount ++;
-            }
-            if (a.getStatus().toLowerCase().contains(keyword.toLowerCase())) {
+            } else if (a.getStatus().toLowerCase().contains(keyword.toLowerCase())) {
                 a.displayInfo();
                 amount ++;
             }
