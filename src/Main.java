@@ -13,8 +13,16 @@ public class Main {
         // Emil 1. show all 2. search animal och 0. Exit (samma som guest)
     }
 
-    public int readNumber(Scanner scanner) {
-        // AI gör i egen branch
+    public static int readNumber(Scanner scanner) {
+
+        while (true) {
+            try {
+                return Integer.parseInt(scanner.nextLine());
+
+            } catch (NumberFormatException e) {
+                System.out.println("Please enter a valid number!");
+            }
+        }
     }
 
 
