@@ -52,6 +52,8 @@ public class Register {
             animal.setName(name);
             animal.setAge(age);
             animal.setStatus(status);
+        } else {
+            System.out.println("Ivalid animal number!");
         }
     }
 
