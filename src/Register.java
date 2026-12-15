@@ -14,8 +14,13 @@ public class Register {
     }
     
     public void showAll() {
+        System.out.println("=== Animals ===");
+        int number = 1;
+
         for (Animal a : animalList) {
+            System.out.println(" === " + number + " ===");
             a.displayInfo();
+            number ++;
         }
     }
 
