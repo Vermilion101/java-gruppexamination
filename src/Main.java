@@ -2,7 +2,39 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        // Kristoffer start menu
+        Scanner scanner = new Scanner(System.in);
+        Register register = new Register();
+        while (true) {
+            System.out.println("=== Animal Shelter ===");
+            System.out.println("1. Guest");
+            System.out.println("2. Staff");
+            System.out.println("0. Exit");
+            System.out.println("Enter a number to proceed:");
+
+            int choice = readNumber(scanner);
+
+            if (choice == 1) {
+                guestMenu(scanner, register);        
+
+            } else if (choice == 2) {
+                System.out.println("Enter password: ");
+                String password = scanner.nextLine();
+
+                if (password.equals("1234")) {
+                    staffMenu(scanner, register);
+                } else {
+                    System.out.println("Incorrect password!");
+                }
+
+            } else if (choice == 0) {
+                System.out.println("Exiting...");
+                break;
+
+            } else {
+                System.out.println("Please enter a valid number!");
+            }
+            
+        }
     }
 
     public void guestMenu() {
