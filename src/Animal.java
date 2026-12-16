@@ -5,7 +5,14 @@ public abstract class Animal {
 
     public Animal(String name, int age, String status) {
         this.name = name;
-        this.age = age;
+
+        if (age >= 0) {
+            this.age = age;
+        } else {
+            this.age = 0;
+            System.out.println("Age cannot be negative! Age was set to 0.");
+        }
+
         this.status = status;
     }
 
